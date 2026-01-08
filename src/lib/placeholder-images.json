@@ -1,3 +1,60 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "home-hero",
+      "name": "Hardware Store Interior",
+      "description": "A wide shot of the interior of a well-stocked hardware store.",
+      "imageUrl": "https://images.unsplash.com/photo-1620388640785-892616248ec8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXJkd2FyZSUyMHN0b3JlfGVufDB8fHx8MTc2Nzg5NzAwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hardware store"
+    },
+    {
+      "id": "about-storefront",
+      "name": "P&B Hardware Storefront",
+      "description": "The exterior of a classic, friendly-looking hardware store.",
+      "imageUrl": "https://images.unsplash.com/photo-1571234809192-88b1c7a2521b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3RvcmUlMjBmcm9udHxlbnwwfHx8fDE3Njc4MjYzMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "store front"
+    },
+    {
+      "id": "product-tools",
+      "name": "Hand Tools",
+      "description": "A collection of various hand tools.",
+      "imageUrl": "https://images.unsplash.com/photo-1567361808960-dec9cb578182?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYW5kJTIwdG9vbHN8ZW58MHx8fHwxNzY3ODk3MDA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hand tools"
+    },
+    {
+      "id": "product-paint",
+      "name": "Paint & Supplies",
+      "description": "An array of paint cans with different colors.",
+      "imageUrl": "https://images.unsplash.com/photo-1542238060-646c7ed65622?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYWludCUyMGNhbnN8ZW58MHx8fHwxNzY3ODYxNTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paint cans"
+    },
+    {
+      "id": "product-plumbing",
+      "name": "Plumbing",
+      "description": "Various plumbing pipes and fittings.",
+      "imageUrl": "https://images.unsplash.com/photo-1554246247-c42d52372c4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGx1bWJpbmclMjBwaXBlc3xlbnwwfHx8fDE3Njc4OTA3NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plumbing pipes"
+    },
+    {
+      "id": "product-electrical",
+      "name": "Electrical",
+      "description": "Electrical supplies like wires, outlets, and switches.",
+      "imageUrl": "https://images.unsplash.com/photo-1614859595464-56db12fa10ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxlbGVjdHJpY2FsJTIwc3VwcGxpZXN8ZW58MHx8fHwxNzY3ODk3MDA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electrical supplies"
+    },
+    {
+      "id": "product-gardening",
+      "name": "Lawn & Garden",
+      "description": "Gardening tools and supplies.",
+      "imageUrl": "https://images.unsplash.com/photo-1661712663315-d851d40bcf07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnYXJkZW5pbmclMjB0b29sc3xlbnwwfHx8fDE3Njc4OTcwMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gardening tools"
+    },
+    {
+      "id": "product-building-materials",
+      "name": "Building Materials",
+      "description": "Lumber and other building materials.",
+      "imageUrl": "https://images.unsplash.com/photo-1637241612956-b7309005288b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxidWlsZGluZyUyMG1hdGVyaWFsc3xlbnwwfHx8fDE3Njc4OTcwMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "building materials"
+    }
+  ]
 }
