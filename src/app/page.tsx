@@ -1,25 +1,40 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { ArrowRight, CheckCircle, Cog, KeyRound, PaintBucket } from 'lucide-react';
+import { ArrowRight, CheckCircle, Cog, KeyRound, PaintBucket, Wrench, Package, Ruler } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 
 const services = [
   {
-    icon: <PaintBucket className="w-10 h-10 text-primary" />,
+    icon: <PaintBucket className="w-12 h-12 text-primary" />,
     title: 'Paint Mixing',
     description: 'Custom paint colors mixed while you wait. Perfect matching for your projects.',
   },
   {
-    icon: <KeyRound className="w-10 h-10 text-primary" />,
+    icon: <KeyRound className="w-12 h-12 text-primary" />,
     title: 'Key Cutting',
     description: 'Fast and accurate key duplication for your home, office, or padlock.',
   },
   {
-    icon: <Cog className="w-10 h-10 text-primary" />,
+    icon: <Cog className="w-12 h-12 text-primary" />,
     title: 'Tool Sharpening',
     description: 'Bring in your dull blades and we will sharpen them to perfection.',
+  },
+    {
+    icon: <Wrench className="w-12 h-12 text-primary" />,
+    title: 'Pipe Threading',
+    description: 'Custom-cut and threaded pipes for your plumbing needs, done in-store.',
+  },
+  {
+    icon: <Package className="w-12 h-12 text-primary" />,
+    title: 'Special Orders',
+    description: 'Can\'t find what you need? We can special order thousands of items for you.',
+  },
+  {
+    icon: <Ruler className="w-12 h-12 text-primary" />,
+    title: 'Project Advice',
+    description: 'Free, friendly advice from our experienced team for your DIY projects.',
   },
 ];
 
@@ -64,19 +79,14 @@ export default function Home() {
             <h2 className="text-3xl font-bold font-headline tracking-tight sm:text-4xl">Our Services</h2>
             <p className="mt-4 text-lg text-muted-foreground">More than just a store. We're here to help.</p>
           </div>
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
             {services.map((service) => (
-              <Card key={service.title} className="text-center">
-                <CardHeader>
-                  <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit">
+              <div key={service.title} className="flex flex-col items-center">
+                  <div className="flex items-center justify-center w-24 h-24 bg-muted rounded-2xl mb-4 transition-all duration-300 hover:bg-primary/10 hover:shadow-md hover:-translate-y-1">
                     {service.icon}
                   </div>
-                </CardHeader>
-                <CardContent>
-                  <h3 className="text-xl font-bold font-headline">{service.title}</h3>
-                  <p className="mt-2 text-muted-foreground">{service.description}</p>
-                </CardContent>
-              </Card>
+                  <h3 className="text-md font-bold font-headline">{service.title}</h3>
+              </div>
             ))}
           </div>
         </div>
