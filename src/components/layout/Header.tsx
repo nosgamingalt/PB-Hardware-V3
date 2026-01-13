@@ -21,17 +21,17 @@ export function Header() {
 
   const NavLinks = ({ inSheet }: { inSheet?: boolean }) => (
     <nav className={cn(
-      "flex items-center gap-6",
-      inSheet ? "flex-col items-start gap-4 pt-8" : "hidden md:flex"
+      "flex items-center gap-8",
+      inSheet ? "flex-col items-start gap-6 pt-12" : "hidden md:flex"
     )}>
       {navLinks.map((link) => (
         <Link
           key={link.href}
           href={link.href}
           className={cn(
-            "text-lg font-medium transition-colors hover:text-primary",
-            pathname === link.href ? "text-primary" : "text-foreground/80",
-            inSheet && "text-2xl"
+            "text-lg font-medium transition-colors hover:text-primary relative after:absolute after:bottom-[-4px] after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-primary after:transition-transform",
+            pathname === link.href ? "text-primary after:scale-x-100" : "text-foreground/80",
+            inSheet && "text-3xl"
           )}
           onClick={() => setIsOpen(false)}
         >
@@ -42,11 +42,11 @@ export function Header() {
   );
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-20 items-center justify-between">
+    <header className="sticky top-0 z-50 w-full border-b border-border/50 bg-background/80 backdrop-blur-lg">
+      <div className="container flex h-24 items-center justify-between">
         <Link href="/" className="flex items-center gap-3">
           <Hammer className="h-8 w-8 text-primary" />
-          <span className="text-2xl font-bold font-headline text-primary">
+          <span className="text-2xl font-bold font-headline text-foreground">
             P&B Hardware
           </span>
         </Link>
@@ -57,11 +57,11 @@ export function Header() {
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
+                <Menu className="h-7 w-7" />
                 <span className="sr-only">Open menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[300px] sm:w-[400px]">
+            <SheetContent side="right" className="w-[80vw] bg-secondary p-8">
                 <div className="flex justify-between items-center mb-8">
                     <Link href="/" className="flex items-center gap-3" onClick={() => setIsOpen(false)}>
                         <Hammer className="h-8 w-8 text-primary" />

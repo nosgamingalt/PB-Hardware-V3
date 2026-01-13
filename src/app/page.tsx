@@ -1,41 +1,19 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { ArrowRight, CheckCircle, Cog, KeyRound, PaintBucket, Wrench, Package, Ruler } from 'lucide-react';
+import { ArrowRight, CheckCircle, Cog, KeyRound, PaintBucket, Wrench, Package, Ruler, HardHat, Lightbulb } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 
 const services = [
-  {
-    icon: <PaintBucket className="w-12 h-12 text-primary" />,
-    title: 'Paint Mixing',
-    description: 'Custom paint colors mixed while you wait. Perfect matching for your projects.',
-  },
-  {
-    icon: <KeyRound className="w-12 h-12 text-primary" />,
-    title: 'Key Cutting',
-    description: 'Fast and accurate key duplication for your home, office, or padlock.',
-  },
-  {
-    icon: <Cog className="w-12 h-12 text-primary" />,
-    title: 'Tool Sharpening',
-    description: 'Bring in your dull blades and we will sharpen them to perfection.',
-  },
-    {
-    icon: <Wrench className="w-12 h-12 text-primary" />,
-    title: 'Pipe Threading',
-    description: 'Custom-cut and threaded pipes for your plumbing needs, done in-store.',
-  },
-  {
-    icon: <Package className="w-12 h-12 text-primary" />,
-    title: 'Special Orders',
-    description: 'Can\'t find what you need? We can special order thousands of items for you.',
-  },
-  {
-    icon: <Ruler className="w-12 h-12 text-primary" />,
-    title: 'Project Advice',
-    description: 'Free, friendly advice from our experienced team for your DIY projects.',
-  },
+  { icon: PaintBucket, title: 'Paint Mixing' },
+  { icon: KeyRound, title: 'Key Cutting' },
+  { icon: Cog, title: 'Tool Sharpening' },
+  { icon: Wrench, title: 'Pipe Threading' },
+  { icon: Package, title: 'Special Orders' },
+  { icon: Ruler, title: 'Project Advice' },
+  { icon: HardHat, title: 'Equipment Rental' },
+  { icon: Lightbulb, title: 'Lighting Showroom' },
 ];
 
 const featuredProducts = PlaceHolderImages.filter(p => p.id.startsWith('product-')).slice(0, 4);
@@ -45,47 +23,50 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center text-center text-white">
+      <section className="relative h-[70vh] min-h-[500px] flex items-center justify-center text-center text-white overflow-hidden">
         {heroImage && (
           <Image
             src={heroImage.imageUrl}
             alt={heroImage.description}
             fill
-            className="object-cover"
+            className="object-cover scale-105"
             priority
             data-ai-hint={heroImage.imageHint}
           />
         )}
-        <div className="absolute inset-0 bg-black/50" />
-        <div className="relative z-10 max-w-4xl px-4">
-          <h1 className="text-4xl md:text-6xl font-bold font-headline tracking-tight">
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent" />
+        <div className="relative z-10 max-w-4xl px-4 flex flex-col items-center">
+          <h1 className="text-4xl md:text-7xl font-bold font-headline tracking-tight">
             Your Community's Hardware Hub
           </h1>
-          <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto">
+          <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto text-foreground/80">
             P&B Hardware is your one-stop shop for tools, supplies, and expert advice in Cadott, Wisconsin.
           </p>
-          <Button asChild size="lg" className="mt-8 bg-primary hover:bg-primary/90 text-primary-foreground">
+          <Button asChild size="lg" className="mt-8 group">
             <Link href="/products">
-              Explore Products <ArrowRight className="ml-2 h-5 w-5" />
+              Explore Products <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
             </Link>
           </Button>
         </div>
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-16 sm:py-24 bg-background">
+      <section id="services" className="py-20 sm:py-32 bg-background">
         <div className="container">
-          <div className="text-center">
-            <h2 className="text-3xl font-bold font-headline tracking-tight sm:text-4xl">Our Services</h2>
-            <p className="mt-4 text-lg text-muted-foreground">More than just a store. We're here to help.</p>
+          <div className="text-center max-w-3xl mx-auto">
+            <h2 className="text-3xl font-bold font-headline tracking-tight sm:text-5xl">Our Services</h2>
+            <p className="mt-6 text-lg text-muted-foreground">More than just a store. We are your partners in every project, big or small, with services designed to make your life easier.</p>
           </div>
-          <div className="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
-            {services.map((service) => (
-              <div key={service.title} className="flex flex-col items-center">
-                  <div className="flex items-center justify-center w-24 h-24 bg-muted rounded-2xl mb-4 transition-all duration-300 hover:bg-primary/10 hover:shadow-md hover:-translate-y-1">
-                    {service.icon}
+          <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+            {services.map((service, index) => (
+              <div key={index} className="group relative flex flex-col items-center justify-center text-center p-6 bg-card rounded-2xl border border-border/50 hover:border-primary/50 transition-all duration-300 hover:-translate-y-2">
+                <div className="absolute inset-0 bg-gradient-to-br from-background via-card to-card opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className="relative z-10 flex flex-col items-center">
+                  <div className="flex items-center justify-center w-16 h-16 bg-secondary rounded-2xl mb-6 text-primary transition-all duration-300 group-hover:scale-110 group-hover:text-accent-foreground group-hover:bg-primary">
+                    <service.icon className="w-8 h-8" />
                   </div>
-                  <h3 className="text-md font-bold font-headline">{service.title}</h3>
+                  <h3 className="text-lg font-bold font-headline">{service.title}</h3>
+                </div>
               </div>
             ))}
           </div>
@@ -93,21 +74,21 @@ export default function Home() {
       </section>
 
       {/* Featured Products Section */}
-      <section id="products" className="py-16 sm:py-24 bg-muted/50">
+      <section id="products" className="py-20 sm:py-32 bg-secondary">
         <div className="container">
-          <div className="text-center">
-            <h2 className="text-3xl font-bold font-headline tracking-tight sm:text-4xl">Featured Products</h2>
-            <p className="mt-4 text-lg text-muted-foreground">Quality brands and a wide selection for any project.</p>
+          <div className="text-center max-w-3xl mx-auto">
+            <h2 className="text-3xl font-bold font-headline tracking-tight sm:text-5xl">Featured Products</h2>
+            <p className="mt-6 text-lg text-muted-foreground">We stock reliable, high-quality brands that you can trust to get the job done right.</p>
           </div>
-          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {featuredProducts.map((product) => (
-              <Card key={product.id} className="overflow-hidden group">
-                <div className="aspect-w-4 aspect-h-3 overflow-hidden">
+              <Card key={product.id} className="overflow-hidden group border border-border/50 transition-all duration-300 hover:border-primary/50 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-2">
+                <div className="aspect-w-1 aspect-h-1 overflow-hidden">
                   <Image
                     src={product.imageUrl}
                     alt={product.description}
                     width={400}
-                    height={300}
+                    height={400}
                     className="object-cover group-hover:scale-105 transition-transform duration-300"
                     data-ai-hint={product.imageHint}
                   />
@@ -120,10 +101,10 @@ export default function Home() {
               </Card>
             ))}
           </div>
-           <div className="text-center mt-12">
-            <Button asChild variant="outline">
+           <div className="text-center mt-16">
+            <Button asChild size="lg" variant="outline">
                 <Link href="/products">
-                See All Products & Services
+                  See All Products
                 </Link>
             </Button>
            </div>
@@ -131,40 +112,30 @@ export default function Home() {
       </section>
 
       {/* Why Choose Us Section */}
-      <section className="py-16 sm:py-24 bg-background">
+      <section className="py-20 sm:py-32 bg-background">
         <div className="container">
-          <div className="text-center">
-            <h2 className="text-3xl font-bold font-headline tracking-tight sm:text-4xl">Why Choose P&B Hardware?</h2>
+          <div className="text-center max-w-3xl mx-auto">
+            <h2 className="text-3xl font-bold font-headline tracking-tight sm:text-5xl">Why P&B Hardware?</h2>
           </div>
-          <div className="mt-12 max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10">
-            <div className="flex items-start gap-4">
-              <CheckCircle className="h-8 w-8 text-accent shrink-0 mt-1" />
-              <div>
-                <h3 className="text-lg font-bold font-headline">Local & Family-Owned</h3>
-                <p className="mt-1 text-muted-foreground">We're your neighbors, committed to serving the Cadott community with a personal touch.</p>
+          <div className="mt-16 max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-12">
+            {[
+              { title: "Local & Family-Owned", description: "We're your neighbors, committed to serving the Cadott community with a personal touch." },
+              { title: "Expert Advice", description: "With years of experience, our knowledgeable staff can help you find the right solution." },
+              { title: "Quality Products", description: "We stock reliable, high-quality brands that you can trust to get the job done right." },
+              { title: "Community Focused", description: "We believe in supporting our local community because we live here too." }
+            ].map((feature, i) => (
+              <div key={i} className="flex items-start gap-6">
+                <div className="flex-shrink-0">
+                  <div className="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 text-primary">
+                    <CheckCircle className="h-6 w-6" />
+                  </div>
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold font-headline">{feature.title}</h3>
+                  <p className="mt-2 text-muted-foreground">{feature.description}</p>
+                </div>
               </div>
-            </div>
-            <div className="flex items-start gap-4">
-              <CheckCircle className="h-8 w-8 text-accent shrink-0 mt-1" />
-              <div>
-                <h3 className="text-lg font-bold font-headline">Expert Advice</h3>
-                <p className="mt-1 text-muted-foreground">With years of experience, our knowledgeable staff can help you find the right solution for your project.</p>
-              </div>
-            </div>
-            <div className="flex items-start gap-4">
-              <CheckCircle className="h-8 w-8 text-accent shrink-0 mt-1" />
-              <div>
-                <h3 className="text-lg font-bold font-headline">Quality Products</h3>
-                <p className="mt-1 text-muted-foreground">We stock reliable, high-quality brands that you can trust to get the job done right.</p>
-              </div>
-            </div>
-            <div className="flex items-start gap-4">
-              <CheckCircle className="h-8 w-8 text-accent shrink-0 mt-1" />
-              <div>
-                <h3 className="text-lg font-bold font-headline">Community Focused</h3>
-                <p className="mt-1 text-muted-foreground">We believe in supporting our local community because we live here too.</p>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
