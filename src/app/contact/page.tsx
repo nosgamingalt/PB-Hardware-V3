@@ -29,7 +29,7 @@ export default function ContactPage() {
                                 <CardContent className="space-y-2 text-lg text-muted-foreground pl-10">
                                     <p>
                                         P&B Hardware<br />
-                                        123 Main Street<br />
+                                        257 N Main Street<br />
                                         Cadott, WI 54727
                                     </p>
                                 </CardContent>
@@ -44,7 +44,7 @@ export default function ContactPage() {
                                     </CardTitle>
                                 </CardHeader>
                                 <CardContent className="space-y-2 text-lg text-muted-foreground pl-10">
-                                     <a href="tel:715-555-1234" className="hover:text-primary transition-colors">(715) 555-1234</a>
+                                     <a href="tel:715-289-3143" className="hover:text-primary transition-colors">(715) 289-3143</a>
                                 </CardContent>
                             </Card>
                              <Card className="bg-card border-border/50">
@@ -74,23 +74,28 @@ export default function ContactPage() {
                             </CardHeader>
                             <CardContent>
                                 <ul className="space-y-3 text-lg text-muted-foreground">
-                                    <li className="flex justify-between"><span>Monday - Friday:</span> <span className="font-medium text-foreground">8:00 AM – 6:00 PM</span></li>
-                                    <li className="flex justify-between"><span>Saturday:</span> <span className="font-medium text-foreground">8:00 AM – 4:00 PM</span></li>
+                                    <li className="flex justify-between"><span>Monday:</span> <span className="font-medium text-foreground">6:30 AM – 5:00 PM</span></li>
+                                    <li className="flex justify-between"><span>Tuesday:</span> <span className="font-medium text-foreground">6:30 AM – 5:00 PM</span></li>
+                                    <li className="flex justify-between"><span>Wednesday:</span> <span className="font-medium text-foreground">6:30 AM – 5:30 PM</span></li>
+                                    <li className="flex justify-between"><span>Thursday:</span> <span className="font-medium text-foreground">6:30 AM – 5:30 PM</span></li>
+                                    <li className="flex justify-between"><span>Friday:</span> <span className="font-medium text-foreground">6:30 AM – 5:30 PM</span></li>
+                                    <li className="flex justify-between"><span>Saturday:</span> <span className="font-medium text-foreground">6:30 AM – 12:00 PM</span></li>
                                     <li className="flex justify-between"><span>Sunday:</span> <span className="font-medium text-foreground">Closed</span></li>
                                 </ul>
+                                <p className="text-sm text-muted-foreground mt-4">*Holiday hours may vary. Please call ahead during major holidays.</p>
                             </CardContent>
                         </Card>
                         <Card className="bg-card border-border/50 overflow-hidden">
                             <div className="aspect-h-4 aspect-w-3 lg:aspect-h-full lg:aspect-w-full h-full">
                                 <iframe 
-                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11347.98188151214!2d-91.1578351554933!3d44.954347710323986!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x52aeb3736855194d%3A0x6e788e0b6b4737a0!2sCadott%2C%20WI%2054727!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus&style=feature:all|element:labels|visibility:off&style=feature:road|element:geometry|color:0x363636"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2836.969894411138!2d-91.15356192383838!3d44.94747767107062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87fd41c8f1e55555%3A0x633a647721832168!2sP%26B%20Lumber%20%26%20Hardware!5e0!3m2!1sen!2sus!4v1719601453316!5m2!1sen!2sus&style=feature:all|element:labels|visibility:off&style=feature:road|element:geometry|color:0x363636"
                                     width="100%"
                                     height="100%"
                                     style={{ border: 0 }}
                                     allowFullScreen={false}
                                     loading="lazy"
                                     referrerPolicy="no-referrer-when-downgrade"
-                                    title="Map of Cadott, WI"
+                                    title="Map to P&B Hardware"
                                     className="rounded-lg filter grayscale contrast-120 opacity-80"
                                 ></iframe>
                             </div>

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Hammer, Mail, MapPin, Phone } from 'lucide-react';
+import { Hammer, Mail, MapPin, Phone, Facebook } from 'lucide-react';
 import { Button } from '../ui/button';
 import { Input } from '../ui/input';
 
@@ -15,7 +15,7 @@ export function Footer() {
     <footer className="bg-secondary text-muted-foreground mt-auto border-t border-border/50">
       <div className="container py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-          <div className="lg:col-span-4">
+          <div className="lg:col-span-3">
             <Link href="/" className="flex items-center gap-3 mb-4">
               <Hammer className="h-8 w-8 text-primary" />
               <span className="text-2xl font-bold font-headline text-foreground">
@@ -23,6 +23,11 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-base mt-4">Your local hardware store in Cadott, Wisconsin. Quality products and friendly service since 1985.</p>
+             <div className="flex items-center gap-4 mt-6">
+                <a href="https://www.facebook.com/pblumbernhardware" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-muted-foreground hover:text-primary transition-colors">
+                    <Facebook className="h-6 w-6" />
+                </a>
+            </div>
           </div>
           
           <div className="lg:col-span-2">
@@ -38,16 +43,18 @@ export function Footer() {
             </ul>
           </div>
           
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-3">
             <h3 className="font-headline text-lg font-semibold text-foreground mb-6">Contact</h3>
             <ul className="space-y-4">
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 mr-3 mt-1 shrink-0 text-primary" />
-                <span>123 Main Street<br />Cadott, WI 54727</span>
+                <a href="https://www.google.com/maps/place/P%26B+Lumber+%26+Hardware/@44.9474777,-91.1535619,17z/data=!3m1!4b1!4m6!3m5!1s0x87fd41c8f1e55555:0x633a647721832168!8m2!3d44.9474739!4d-91.150987!16s%2Fg%2F1td8qgfx?entry=ttu" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                    257 N Main Street<br />Cadott, WI 54727
+                </a>
               </li>
               <li className="flex items-center">
                 <Phone className="h-5 w-5 mr-3 shrink-0 text-primary" />
-                <a href="tel:715-555-1234" className="hover:text-primary transition-colors">(715) 555-1234</a>
+                <a href="tel:715-289-3143" className="hover:text-primary transition-colors">(715) 289-3143</a>
               </li>
               <li className="flex items-center">
                 <Mail className="h-5 w-5 mr-3 shrink-0 text-primary" />
